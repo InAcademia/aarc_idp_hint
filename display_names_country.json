@@ -1405,6 +1405,10 @@
             "en": "IMIP - Instituto de Medicina Integral Prof. Fernando Figueira",
             "pt-br": "IMIP - Instituto de Medicina Integral Prof. Fernando Figueira"
         },
+        "https://cafernp.pe.senac.br/idp/shibboleth": {
+            "en": "SENAC PE - SERVICO NACIONAL DE APRENDIZAGEM COMERCIAL",
+            "pt-br": "SENAC PE - SERVICO NACIONAL DE APRENDIZAGEM COMERCIAL"
+        },
         "https://cafernp1.ipt.br/idp/shibboleth": {
             "en": "IPT - Instituto de Pesquisas Tecnologicas do Estado de Sao Paulo",
             "pt-br": "IPT - Instituto de Pesquisas Tecnologicas do Estado de Sao Paulo"
@@ -2593,6 +2597,9 @@
         "https://shib.cmaisonneuve.qc.ca/idp/shibboleth": {
             "en": "Collège de Maisonneuve",
             "fr": "Collège de Maisonneuve"
+        },
+        "https://shib.norquest.ca/idp/shibboleth": {
+            "en": "NorQuest College"
         },
         "https://shib.svc.ulaval.ca/idp/shibboleth": {
             "en": "Université Laval",
@@ -6396,10 +6403,6 @@
         "https://identity.hwr-berlin.de/idp/shibboleth": {
             "de": "Hochschule für Wirtschaft und Recht Berlin",
             "en": "Berlin School of Economics and Law (HWR)"
-        },
-        "https://idp-dev.mhb-fontane.de/idp/shibboleth": {
-            "de": "Medizinische Hochschule Brandenburg",
-            "en": "Brandenburg Medical School"
         },
         "https://idp-mosbach.dhbw.de/idp/shibboleth": {
             "de": "DHBW Mosbach",

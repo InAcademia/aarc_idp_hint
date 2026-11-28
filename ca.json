@@ -250,6 +250,9 @@
         "en": "Collège de Maisonneuve",
         "fr": "Collège de Maisonneuve"
     },
+    "https://shib.norquest.ca/idp/shibboleth": {
+        "en": "NorQuest College"
+    },
     "https://shib.svc.ulaval.ca/idp/shibboleth": {
         "en": "Université Laval",
         "fr": "Université Laval"
