@@ -1,4 +1,7 @@
 {
+    "https://idp.dtu.edu.et/simplesaml/module.php/saml/idp/metadata": {
+        "en": "Debre Tabor University"
+    },
     "https://idp.ethernet.edu.et/idp/shibboleth": {
         "en": "Ethiopian Education and Research Network (EthERNet)"
     },

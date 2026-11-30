@@ -99,10 +99,6 @@
         "en": "He University",
         "zh": "辽宁何氏医学院(He University)"
     },
-    "https://idp-lib.imau.edu.cn/idp/shibboleth": {
-        "en": "Inner Mongolia Agricultural University",
-        "zh": "内蒙古农业大学(Inner Mongolia Agricultural University)"
-    },
     "https://idp-lib.jlu.edu.cn/idp/shibboleth": {
         "en": "Jilin University",
         "zh": "吉林大学(Jilin University)"
@@ -487,10 +483,6 @@
         "en": "China Pharmaceutical University",
         "zh": "中国药科大学(China Pharmaceutical University)"
     },
-    "https://idp.cqcst.edu.cn/idp/shibboleth": {
-        "en": "Chongqing Metropolitan College of Science and Technology",
-        "zh": "重庆城市科技学院(Chongqing Metropolitan College of Science and Technology)"
-    },
     "https://idp.cqctcm.edu.cn/idp/shibboleth": {
         "en": "Chongqing College Of Traditional Chinese Medicine",
         "zh": "重庆中医药学院(Chongqing College Of Traditional Chinese Medicine)"
@@ -663,10 +655,6 @@
         "en": "Fujian Normal University",
         "zh": "福建师范大学(Fujian Normal University)"
     },
-    "https://idp.fjpsc.edu.cn/idp/shibboleth": {
-        "en": "Fujian Police College",
-        "zh": "福建警察学院(Fujian Police College)"
-    },
     "https://idp.fjsmu.edu.cn/idp/shibboleth": {
         "en": "Sanming University",
         "zh": "三明学院(Sanming University)"
@@ -798,10 +786,6 @@
     "https://idp.gxufe.edu.cn/idp/shibboleth": {
         "en": "Guangxi University of Finance  and Economics",
         "zh": "广西财经学院(Guangxi University of Finance  and Economics)"
-    },
-    "https://idp.gzarts.edu.cn/idp/shibboleth": {
-        "en": "Guangzhou Academy of Fine Arts",
-        "zh": "广州美术学院(Guangzhou Academy of Fine Arts)"
     },
     "https://idp.gznu.edu.cn/idp/shibboleth": {
         "en": "Guizhou Normal University",
@@ -1395,10 +1379,6 @@
         "en": "Ocean University of China",
         "zh": "中国海洋大学(Ocean University of China)"
     },
-    "https://idp.pazhoulab.edu.cn/idp/shibboleth": {
-        "en": "Pazhou Lab",
-        "zh": "人工智能与数字经济广东省实验室（广州）(Pazhou Lab)"
-    },
     "https://idp.pdsu.edu.cn/idp/shibboleth": {
         "en": "Pingdingshan University",
         "zh": "平顶山学院(Pingdingshan University)"
@@ -1514,10 +1494,6 @@
     "https://idp.scut.edu.cn/idp/shibboleth": {
         "en": "South China University of Technology",
         "zh": "华南理工大学(South China University of Technology)"
-    },
-    "https://idp.sd.edu.cn/idp/shibboleth": {
-        "en": "CERNET-SD",
-        "zh": "赛尔网络有限公司山东分公司(CERNET-SD)"
     },
     "https://idp.sdaeu.edu.cn/idp/shibboleth": {
         "en": "Shandong Agriculture And Engineering University",
@@ -2079,10 +2055,6 @@
         "en": "Xiamen University of Technology",
         "zh": "厦门理工学院(Xiamen University of Technology)"
     },
-    "https://idp.xnai.edu.cn/idp/shibboleth": {
-        "en": "Xiamen National Accounting Institute",
-        "zh": "厦门国家会计学院(Xiamen National Accounting Institute)"
-    },
     "https://idp.xsyu.edu.cn/idp/shibboleth": {
         "en": "Xi'an Shiyou University",
         "zh": "西安石油大学(Xi'an Shiyou University)"
@@ -2174,10 +2146,6 @@
     "https://idp.zcmu.edu.cn/idp/shibboleth": {
         "en": "Zhejiang Chinese Medical  University",
         "zh": "浙江中医药大学(Zhejiang Chinese Medical  University)"
-    },
-    "https://idp.zhongxi.cn/idp/shibboleth": {
-        "en": "The Central Academy of Drama",
-        "zh": "中央戏剧学院(The Central Academy of Drama)"
     },
     "https://idp.zisu.edu.cn/idp/shibboleth": {
         "en": "Zhejiang International Studies University",
