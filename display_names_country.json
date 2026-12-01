@@ -4552,10 +4552,6 @@
             "en": "ShanghaiTech University",
             "zh": "上海科技大学(ShanghaiTech University)"
         },
-        "https://idp.shec.edu.cn/idp/shibboleth": {
-            "en": "Information Center of SMEC",
-            "zh": "上海市教育委员会信息中心(Information Center of SMEC)"
-        },
         "https://idp.shisu.edu.cn/idp/shibboleth": {
             "en": "Shanghai International Studies University",
             "zh": "上海外国语大学(Shanghai International Studies University)"
@@ -8607,7 +8603,8 @@
             "et": "Eesti Kunstiakadeemia"
         },
         "https://idp.taltech.ee/simplesaml/module.php/saml/idp/metadata": {
-            "en": "https://idp.taltech.ee/simplesaml/module.php/saml/idp/metadata"
+            "en": "Tallinn University of Technology",
+            "et": "Tallinna Tehnikaülikool"
         },
         "https://memm.hep.kbfi.ee/saml2/idp/metadata.php": {
             "en": "https://memm.hep.kbfi.ee/saml2/idp/metadata.php"
@@ -9376,11 +9373,17 @@
         }
     },
     "et": {
+        "https://idp.bdu.edu.et/simplesaml/module.php/saml/idp/metadata": {
+            "en": "Bahir Dar University"
+        },
         "https://idp.dtu.edu.et/simplesaml/module.php/saml/idp/metadata": {
             "en": "Debre Tabor University"
         },
         "https://idp.ethernet.edu.et/idp/shibboleth": {
             "en": "Ethiopian Education and Research Network (EthERNet)"
+        },
+        "https://idp.hu.edu.et/simplesaml/module.php/saml/idp/metadata": {
+            "en": "Hawassa University"
         },
         "https://idp2.ethernet.edu.et/idp/shibboleth": {
             "en": "Ethiopian Education and Research Network (EthERNet)-IdP2"
@@ -14644,12 +14647,6 @@
             "en": "LAIFE (Latvian academic identity federation)",
             "lv": "LAIFE (Latvijas akadēmiskās identitātes federācija)"
         },
-        "https://idp.llu.lv/idp/shibboleth": {
-            "en": "Latvia University of Agriculture"
-        },
-        "https://liepu-idp.lanet.lv": {
-            "en": "Liepaja University"
-        },
         "https://lkk-idp.lanet.lv": {
             "en": "Latvian College of Culture at the Latvian Academy of Culture"
         },
@@ -14671,9 +14668,6 @@
         "https://psk-idp.lanet.lv": {
             "en": "Pauls Stradins Medical College of the University of Latvia"
         },
-        "https://ra-idp.lanet.lv": {
-            "en": "Rezekne Academy of Technologies"
-        },
         "https://rja-idp.lanet.lv": {
             "en": "Riga Graduate School of Law"
         },
@@ -14682,9 +14676,6 @@
         },
         "https://skmms-idp.lanet.lv": {
             "en": "Riga Red Cross Medical College"
-        },
-        "https://vea-idp.lanet.lv": {
-            "en": "Ventspils University College"
         }
     },
     "ma": {
@@ -17816,6 +17807,10 @@
             "en": "Slovak Academy of Sciences",
             "sk": "Slovenská akadémia vied"
         },
+        "https://idp.snk.sk/idp/shibboleth": {
+            "en": "Slovak National Library",
+            "sk": "Slovenská národná knižnica"
+        },
         "https://idp.stuba.sk/idp/shibboleth": {
             "en": "Slovak University of Technology in Bratislava",
             "sk": "Slovenská technická univerzita v Bratislave"
@@ -18416,6 +18411,10 @@
         "https://kimlik.tarsus.edu.tr/idp/shibboleth": {
             "en": "Tarsus University",
             "tr": "Tarsus Üniversitesi"
+        },
+        "https://kimlik.tibu.edu.tr/simplesaml": {
+            "en": "International Islamic Science and Technology University of Turkey",
+            "tr": "Türkiye Uluslararası İslam Bilim ve Teknoloji Üniversitesi"
         },
         "https://kimlik.topkapi.edu.tr/simplesaml/saml2/idp/metadata.php": {
             "en": "Istanbul Topkapi University",

@@ -475,6 +475,10 @@
         "en": "Tarsus University",
         "tr": "Tarsus Üniversitesi"
     },
+    "https://kimlik.tibu.edu.tr/simplesaml": {
+        "en": "International Islamic Science and Technology University of Turkey",
+        "tr": "Türkiye Uluslararası İslam Bilim ve Teknoloji Üniversitesi"
+    },
     "https://kimlik.topkapi.edu.tr/simplesaml/saml2/idp/metadata.php": {
         "en": "Istanbul Topkapi University",
         "tr": "İstanbul Topkapı Üniversitesi"

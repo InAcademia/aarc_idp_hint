@@ -43,6 +43,10 @@
         "en": "Slovak Academy of Sciences",
         "sk": "Slovenská akadémia vied"
     },
+    "https://idp.snk.sk/idp/shibboleth": {
+        "en": "Slovak National Library",
+        "sk": "Slovenská národná knižnica"
+    },
     "https://idp.stuba.sk/idp/shibboleth": {
         "en": "Slovak University of Technology in Bratislava",
         "sk": "Slovenská technická univerzita v Bratislave"
