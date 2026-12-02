@@ -211,6 +211,10 @@
         "en": "Ankara University",
         "tr": "Ankara Üniversitesi"
     },
+    "https://kim.ayk.gov.tr/simplesaml/saml2/idp/metadata.php": {
+        "en": "Atatürk Supreme Council for Culture, Language, and History",
+        "tr": "Atatürk Kültür, Dil ve Tarih Yüksek Kurumu"
+    },
     "https://kimlik.29mayis.edu.tr/simplesaml/saml2/idp/metadata.php": {
         "en": "29 Mayis University",
         "tr": "29 Mayıs Üniversitesi"

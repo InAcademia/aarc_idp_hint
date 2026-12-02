@@ -120,6 +120,9 @@
     "https://sso.identity.ichec.ie/realms/ichec-staff": {
         "en": "Irish Centre for High-End Computing - Staff MFA"
     },
+    "https://sso.ipa.ichec.ie/realms/ichec-staff": {
+        "en": "Irish Centre for High-End Computing - Staff"
+    },
     "https://sso.ucd.ie/idp/shibboleth": {
         "en": "University College Dublin",
         "ga": "An Coláiste Ollscoile, Baile Átha Cliath"

@@ -11769,6 +11769,9 @@
         "https://sso.identity.ichec.ie/realms/ichec-staff": {
             "en": "Irish Centre for High-End Computing - Staff MFA"
         },
+        "https://sso.ipa.ichec.ie/realms/ichec-staff": {
+            "en": "Irish Centre for High-End Computing - Staff"
+        },
         "https://sso.ucd.ie/idp/shibboleth": {
             "en": "University College Dublin",
             "ga": "An Coláiste Ollscoile, Baile Átha Cliath"
@@ -14332,12 +14335,6 @@
         },
         "https://rafiki.strathmore.edu/simplesaml/saml2/idp/metadata.php": {
             "en": "Strathmore University"
-        }
-    },
-    "kg": {
-        "https://idp.kif.kg/simplesaml/saml2/idp/metadata.php": {
-            "en": "KIF-IDP",
-            "ky": "KIF-IDP"
         }
     },
     "kr": {
@@ -18147,6 +18144,10 @@
         "https://kds.ankara.edu.tr/idp/shibboleth": {
             "en": "Ankara University",
             "tr": "Ankara Üniversitesi"
+        },
+        "https://kim.ayk.gov.tr/simplesaml/saml2/idp/metadata.php": {
+            "en": "Atatürk Supreme Council for Culture, Language, and History",
+            "tr": "Atatürk Kültür, Dil ve Tarih Yüksek Kurumu"
         },
         "https://kimlik.29mayis.edu.tr/simplesaml/saml2/idp/metadata.php": {
             "en": "29 Mayis University",
