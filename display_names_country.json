@@ -9159,6 +9159,10 @@
             "en": "Universidad Fernando Pessoa Canarias",
             "es": "Universidad Fernando Pessoa Canarias"
         },
+        "https://www.rediris.es/sir/ufvidp": {
+            "en": "Universidad Francisco de Vitoria",
+            "es": "Universidad Francisco de Vitoria"
+        },
         "https://www.rediris.es/sir/ugridp": {
             "en": "Universidad de Granada",
             "es": "Universidad de Granada"
@@ -9376,6 +9380,9 @@
         "https://idp.bdu.edu.et/simplesaml/module.php/saml/idp/metadata": {
             "en": "Bahir Dar University"
         },
+        "https://idp.dku.edu.et/simplesaml/module.php/saml/idp/metadata": {
+            "en": "Debark University"
+        },
         "https://idp.dtu.edu.et/simplesaml/module.php/saml/idp/metadata": {
             "en": "Debre Tabor University"
         },
@@ -9384,9 +9391,6 @@
         },
         "https://idp.hu.edu.et/simplesaml/module.php/saml/idp/metadata": {
             "en": "Hawassa University"
-        },
-        "https://idp2.ethernet.edu.et/idp/shibboleth": {
-            "en": "Ethiopian Education and Research Network (EthERNet)-IdP2"
         }
     },
     "fi": {
@@ -10559,10 +10563,6 @@
         "https://refid-auth.campus-condorcet.fr/saml/metadata/idp": {
             "en": "CAMPUS CONDORCET",
             "fr": "CAMPUS CONDORCET"
-        },
-        "https://ruhnu.univ-tlse2.fr/idp/shibboleth": {
-            "en": "University of Toulouse Jean Jaurès - Old Ruhnu",
-            "fr": "Université Toulouse Jean Jaurès - Ancien Ruhnu"
         },
         "https://sac.ecam.fr/idp/shibboleth": {
             "en": "Ecam LaSalle",
@@ -18616,10 +18616,6 @@
         "https://yetkim.ticaret.edu.tr/idp/shibboleth": {
             "en": "Istanbul Ticaret University",
             "tr": "İstanbul Ticaret Üniversitesi"
-        },
-        "https://yetkim.yildiz.edu.tr/idp/shibboleth": {
-            "en": "Yildiz Technical University",
-            "tr": "Yıldız Teknik Üniversitesi"
         },
         "https://yetkimidp.isikun.edu.tr/idp/shibboleth": {
             "en": "FMV Işık University",

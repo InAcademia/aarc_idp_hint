@@ -967,10 +967,6 @@
         "en": "CAMPUS CONDORCET",
         "fr": "CAMPUS CONDORCET"
     },
-    "https://ruhnu.univ-tlse2.fr/idp/shibboleth": {
-        "en": "University of Toulouse Jean Jaurès - Old Ruhnu",
-        "fr": "Université Toulouse Jean Jaurès - Ancien Ruhnu"
-    },
     "https://sac.ecam.fr/idp/shibboleth": {
         "en": "Ecam LaSalle",
         "fr": "Ecam LaSalle"

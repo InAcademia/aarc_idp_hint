@@ -2,6 +2,9 @@
     "https://idp.bdu.edu.et/simplesaml/module.php/saml/idp/metadata": {
         "en": "Bahir Dar University"
     },
+    "https://idp.dku.edu.et/simplesaml/module.php/saml/idp/metadata": {
+        "en": "Debark University"
+    },
     "https://idp.dtu.edu.et/simplesaml/module.php/saml/idp/metadata": {
         "en": "Debre Tabor University"
     },
@@ -10,8 +13,5 @@
     },
     "https://idp.hu.edu.et/simplesaml/module.php/saml/idp/metadata": {
         "en": "Hawassa University"
-    },
-    "https://idp2.ethernet.edu.et/idp/shibboleth": {
-        "en": "Ethiopian Education and Research Network (EthERNet)-IdP2"
     }
 }
