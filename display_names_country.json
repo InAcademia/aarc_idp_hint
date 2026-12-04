@@ -11978,6 +11978,9 @@
         "https://idp.cept.ac.in/idp/shibboleth": {
             "en": "CEPT University"
         },
+        "https://idp.cicr.org.in/idp/shibboleth": {
+            "en": "ICAR-Central Institute for Cotton Research"
+        },
         "https://idp.cift.res.in/idp/shibboleth": {
             "en": "ICAR- Central Institute of Fisheries Technology (CIFT)"
         },
@@ -12239,6 +12242,9 @@
         "https://idp.iitrpr.ac.in/idp/shibboleth": {
             "en": "Indian Institute Of Technology–Ropar (IIT–Ropar)"
         },
+        "https://idp.iksv.ac.in/idp/shibboleth": {
+            "en": "Rajkumari Indira Singh Kala Sangit Vishwavidyalaya"
+        },
         "https://idp.indiraedu.com/idp/shibboleth": {
             "en": "Indira Group Of Institute, Pune"
         },
@@ -12472,6 +12478,9 @@
         },
         "https://idp.nec.edu.in/idp/shibboleth": {
             "en": "National Engineering College"
+        },
+        "https://idp.neist.res.in/idp/shibboleth": {
+            "en": "CSIR – North East Institute Of Science And Technology"
         },
         "https://idp.nfsu.edu.in/idp/shibboleth": {
             "en": "National Forensic Sciences University"
