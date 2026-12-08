@@ -27,6 +27,10 @@
         "en": "ESIEA - Ecole Supérieure d'Informatique Electronique Automatique",
         "fr": "ESIEA - Ecole Supérieure d'Informatique Electronique Automatique"
     },
+    "https://ansrvshib.uco.fr/idp/shibboleth": {
+        "en": "UCO",
+        "fr": "UCO"
+    },
     "https://apps.univ-lr.fr/idp/shibboleth": {
         "en": "La Rochelle University",
         "fr": "La Rochelle Université"
@@ -1106,6 +1110,10 @@
     "https://sso.bordeaux-inp.fr/idp/shibboleth": {
         "en": "Bordeaux INP",
         "fr": "Bordeaux INP"
+    },
+    "https://sso.centralesupelec.fr/saml/metadata": {
+        "en": "CentraleSupelec",
+        "fr": "CentraleSupelec"
     },
     "https://sso.cnes.fr": {
         "en": "CNES",

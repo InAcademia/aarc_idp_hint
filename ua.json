@@ -14,6 +14,10 @@
         "en": "Kyiv National Linguistic University",
         "uk": "Київський національний лінгвістичний університет"
     },
+    "https://idp.knuba.edu.ua/saml-idp": {
+        "en": "Kyiv National University of Construction and Architecture",
+        "uk": "Київський національний університет будівництва і архітектури"
+    },
     "https://idp.kubg.edu.ua/simplesaml/saml2/idp/metadata.php": {
         "en": "https://idp.kubg.edu.ua/simplesaml/saml2/idp/metadata.php"
     },

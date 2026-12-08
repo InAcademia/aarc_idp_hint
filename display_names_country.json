@@ -1453,10 +1453,6 @@
             "en": "CEUB - Centro Universitario de Brasilia",
             "pt-br": "CEUB - Centro Universitario de Brasilia"
         },
-        "https://hibonite.fapesp.br/idp/shibboleth": {
-            "en": "FAPESP - Fundacao de Amparo a Pesquisa de Sao Paulo",
-            "pt-br": "FAPESP - Fundacao de Amparo a Pesquisa de Sao Paulo"
-        },
         "https://idp-atualizado.ifap.edu.br/idp/shibboleth": {
             "en": "IFAP - Instituto Federal do Amapa",
             "pt-br": "IFAP - Instituto Federal do Amapa"
@@ -5052,10 +5048,6 @@
             "en": "Xi'an University of Science and Technology",
             "zh": "西安科技大学(Xi'an University of Science and Technology)"
         },
-        "https://idp.xxmu.edu.cn/idp/shibboleth": {
-            "en": "Xinxiang Medical University",
-            "zh": "新乡医学院(Xinxiang Medical University)"
-        },
         "https://idp.xxu.edu.cn/idp/shibboleth": {
             "en": "Xinxiang University",
             "zh": "新乡学院(Xinxiang University)"
@@ -8178,6 +8170,10 @@
             "da": "Alexandra Instituttet",
             "en": "Alexandra Institute"
         },
+        "https://sts.windows.net/7882421d-c23b-4c72-bf42-9280889dfb90/": {
+            "da": "Det Kongelige Danske Kunstakademi Billedkunstskolerne",
+            "en": "The Royal Danish Academy of Fine Arts, Schools of Visual Arts"
+        },
         "https://sts.windows.net/8c4b86b1-f982-431e-ad78-88eccf41e1f0/": {
             "en": "Iceland University of the Arts",
             "is": "Listaháskóli Íslands"
@@ -9624,6 +9620,10 @@
             "en": "ESIEA - Ecole Supérieure d'Informatique Electronique Automatique",
             "fr": "ESIEA - Ecole Supérieure d'Informatique Electronique Automatique"
         },
+        "https://ansrvshib.uco.fr/idp/shibboleth": {
+            "en": "UCO",
+            "fr": "UCO"
+        },
         "https://apps.univ-lr.fr/idp/shibboleth": {
             "en": "La Rochelle University",
             "fr": "La Rochelle Université"
@@ -10703,6 +10703,10 @@
         "https://sso.bordeaux-inp.fr/idp/shibboleth": {
             "en": "Bordeaux INP",
             "fr": "Bordeaux INP"
+        },
+        "https://sso.centralesupelec.fr/saml/metadata": {
+            "en": "CentraleSupelec",
+            "fr": "CentraleSupelec"
         },
         "https://sso.cnes.fr": {
             "en": "CNES",
@@ -16363,6 +16367,9 @@
         "https://idp.uet.edu.pk/idp/shibboleth": {
             "en": "University of Engineering and Technology (UET), Lahore Pakistan"
         },
+        "https://idp.uoh.edu.pk/idp/shibboleth": {
+            "en": "The University of Haripur"
+        },
         "https://idp2.pern.edu.pk/idp/shibboleth": {
             "en": "PERN IdP Pakistan"
         },
@@ -18694,6 +18701,10 @@
         "https://idp.knlu.edu.ua/idp": {
             "en": "Kyiv National Linguistic University",
             "uk": "Київський національний лінгвістичний університет"
+        },
+        "https://idp.knuba.edu.ua/saml-idp": {
+            "en": "Kyiv National University of Construction and Architecture",
+            "uk": "Київський національний університет будівництва і архітектури"
         },
         "https://idp.kubg.edu.ua/simplesaml/saml2/idp/metadata.php": {
             "en": "https://idp.kubg.edu.ua/simplesaml/saml2/idp/metadata.php"
