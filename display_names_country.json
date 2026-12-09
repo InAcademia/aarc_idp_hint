@@ -12249,6 +12249,9 @@
         "https://idp.iksv.ac.in/idp/shibboleth": {
             "en": "Rajkumari Indira Singh Kala Sangit Vishwavidyalaya"
         },
+        "https://idp.imsc.res.in/idp/shibboleth": {
+            "en": "The Institute of Mathematical Sciences"
+        },
         "https://idp.indiraedu.com/idp/shibboleth": {
             "en": "Indira Group Of Institute, Pune"
         },
@@ -12437,6 +12440,9 @@
         },
         "https://idp.mlritm.ac.in/idp/shibboleth": {
             "en": "MLR Institute of Technology and Management"
+        },
+        "https://idp.mlsu.ac.in/idp/shibboleth": {
+            "en": "Mohanlal Sukhadia University, Udaipur (Rajasthan)"
         },
         "https://idp.mmhapu.ac.in/idp/shibboleth": {
             "en": "MAULANA MAZHARUL HAQUE ARABIC and PERSIAN UNIVERSITY"
@@ -20173,6 +20179,9 @@
         },
         "http://sso.sunderland.ac.uk/auth/metadata": {
             "en": "University of Sunderland"
+        },
+        "http://sts.platform.rmunify.com/sts": {
+            "en": "RM Unify"
         },
         "http://stsr4l.who.int/adfs/services/trust": {
             "en": "Research4Life"

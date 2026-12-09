@@ -8,6 +8,9 @@
     "http://sso.sunderland.ac.uk/auth/metadata": {
         "en": "University of Sunderland"
     },
+    "http://sts.platform.rmunify.com/sts": {
+        "en": "RM Unify"
+    },
     "http://stsr4l.who.int/adfs/services/trust": {
         "en": "Research4Life"
     },
