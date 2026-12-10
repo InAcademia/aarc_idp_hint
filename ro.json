@@ -19,6 +19,14 @@
         "en": "University \"Politehnica\" of Bucharest",
         "ro": "Universitatea \"Politehnica\" din București"
     },
+    "https://edu.iccv.ro/simplesaml/saml2/idp/metadata.php": {
+        "en": "Research Institute for Quality of Life",
+        "ro": "Institutul de Cercetare a Calității Vieții"
+    },
+    "https://edu.ince.ro/simplesaml/saml2/idp/metadata.php": {
+        "en": "INCE – Romanian Academy",
+        "ro": "INCE – Academia Română"
+    },
     "https://eduid.umfiasi.ro/idp/shibboleth": {
         "en": "University of Medicine and Pharmacy \"Grigore T. Popa\" from Iași",
         "ro": "Universitatea de Medicină și Farmacie \"Grigore T. Popa\" din Iași"

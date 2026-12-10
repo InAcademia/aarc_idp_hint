@@ -29,7 +29,7 @@
     },
     "https://ansrvshib.uco.fr/idp/shibboleth": {
         "en": "UCO",
-        "fr": "UCO"
+        "fr": "Université Catholique de l'Ouest"
     },
     "https://apps.univ-lr.fr/idp/shibboleth": {
         "en": "La Rochelle University",
@@ -1189,7 +1189,7 @@
     },
     "https://ucoshib.uco.fr/idp/shibboleth": {
         "en": "Université Catholique de l'Ouest",
-        "fr": "Université Catholique de l'Ouest"
+        "fr": "UCO."
     },
     "https://upnidp2.parisnanterre.fr/idp/shibboleth": {
         "en": "University Paris Nanterre",

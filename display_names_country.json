@@ -3800,6 +3800,10 @@
             "en": "henan institute of technology",
             "zh": "河南工学院(henan institute of technology)"
         },
+        "https://idp.hamu.edu.cn/idp/shibboleth": {
+            "en": "Henan Medical University",
+            "zh": "河南医药大学(Henan Medical University)"
+        },
         "https://idp.haust.edu.cn/idp/shibboleth": {
             "en": "Henan University of Science and Technology",
             "zh": "河南科技大学(Henan University of Science and Technology)"
@@ -8624,6 +8628,10 @@
             "en": "EMKTS Microsoft ENTRA",
             "et": "EMKTS Microsoft ENTRA"
         },
+        "https://taat.eamt.ee/simplesaml/module.php/saml/idp/metadata": {
+            "en": "Estonian Academy of Music and Theatre",
+            "et": "Eesti Muusika- ja Teatriakadeemia"
+        },
         "https://taat.eamt.ee/taat/saml2/idp/metadata.php": {
             "en": "Estonian Academy of Music and Theatre",
             "et": "Eesti Muusika- ja Teatriakadeemia"
@@ -9622,7 +9630,7 @@
         },
         "https://ansrvshib.uco.fr/idp/shibboleth": {
             "en": "UCO",
-            "fr": "UCO"
+            "fr": "Université Catholique de l'Ouest"
         },
         "https://apps.univ-lr.fr/idp/shibboleth": {
             "en": "La Rochelle University",
@@ -10782,7 +10790,7 @@
         },
         "https://ucoshib.uco.fr/idp/shibboleth": {
             "en": "Université Catholique de l'Ouest",
-            "fr": "Université Catholique de l'Ouest"
+            "fr": "UCO."
         },
         "https://upnidp2.parisnanterre.fr/idp/shibboleth": {
             "en": "University Paris Nanterre",
@@ -13361,10 +13369,6 @@
         "https://idp.hunimed.eu/idp/shibboleth": {
             "en": "Humanitas University",
             "it": "Humanitas University"
-        },
-        "https://idp.ictp.it/simplesaml/saml2/idp/metadata.php": {
-            "en": "The Abdus Salam International Centre for Theoretical Physics (ICTP)",
-            "it": "The Abdus Salam International Centre for Theoretical Physics (ICTP)"
         },
         "https://idp.iit.it/idp/shibboleth": {
             "en": "IIT - Istituto Italiano di Tecnologia",
@@ -17202,6 +17206,14 @@
         "https://bridge.login.upb.ro/saml2/idp/metadata.php": {
             "en": "University \"Politehnica\" of Bucharest",
             "ro": "Universitatea \"Politehnica\" din București"
+        },
+        "https://edu.iccv.ro/simplesaml/saml2/idp/metadata.php": {
+            "en": "Research Institute for Quality of Life",
+            "ro": "Institutul de Cercetare a Calității Vieții"
+        },
+        "https://edu.ince.ro/simplesaml/saml2/idp/metadata.php": {
+            "en": "INCE – Romanian Academy",
+            "ro": "INCE – Academia Română"
         },
         "https://eduid.umfiasi.ro/idp/shibboleth": {
             "en": "University of Medicine and Pharmacy \"Grigore T. Popa\" from Iași",
