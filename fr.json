@@ -631,10 +631,6 @@
         "en": "Observatoire de la Côte d'Azur",
         "fr": "Observatoire de la Côte d'Azur"
     },
-    "https://idp.oniris-nantes.fr/realms/master": {
-        "en": "Oniris – VetAgroBio Nantes - ECOLE NATIONALE",
-        "fr": "Oniris – VetAgroBio Nantes - ECOLE NATIONALE"
-    },
     "https://idp.paris-lavillette.archi.fr/idp/shibboleth": {
         "en": "Ensa Paris-La Villette - Teaching Staff",
         "fr": "Ensa Paris-La Villette - Enseignants"

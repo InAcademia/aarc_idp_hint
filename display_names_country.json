@@ -2946,6 +2946,10 @@
             "en": "Pontificia Universidad Católica de Valparaíso (Alumnos)",
             "es": "Pontificia Universidad Católica de Valparaíso (Alumnos)"
         },
+        "https://cofre.uv.cl/simplesaml/saml2/idp/metadata.php": {
+            "en": "Universidad de Valparaiso",
+            "es": "Universidad de Valparaiso"
+        },
         "https://id.reuna.cl/simplesaml/module.php/saml/idp/metadata": {
             "en": "ID REUNA",
             "es": "ID REUNA"
@@ -2962,14 +2966,6 @@
             "en": "BEIC - ANID",
             "es": "BEIC - ANID"
         },
-        "https://idp3.redclara.net/idp/shibboleth": {
-            "en": "RedCLARA - Cooperacion Latino Americana de Redes Avanzadas",
-            "es": "RedCLARA - Cooperacion Latino Americana de Redes Avanzadas"
-        },
-        "https://proxy.redclara.net/idp": {
-            "en": "RedCLARA Proxy IdP",
-            "es": "RedCLARA Proxy IdP"
-        },
         "https://samlphp.uoh.cl/simplesaml/saml2/idp/metadata.php": {
             "en": "Universidad de O'Higgins",
             "es": "Universidad de O'Higgins"
@@ -2981,6 +2977,10 @@
         "https://sso.uc.cl/cas/idp": {
             "en": "Pontificia Universidad Católica de Chile",
             "es": "Pontificia Universidad Católica de Chile"
+        },
+        "https://sts.windows.net/f40736de-b7b6-427b-8c30-02815bca26b9/": {
+            "en": "Universidad Arturo Prat",
+            "es": "Universidad Arturo Prat"
         }
     },
     "cn": {
@@ -10232,10 +10232,6 @@
             "en": "Observatoire de la Côte d'Azur",
             "fr": "Observatoire de la Côte d'Azur"
         },
-        "https://idp.oniris-nantes.fr/realms/master": {
-            "en": "Oniris – VetAgroBio Nantes - ECOLE NATIONALE",
-            "fr": "Oniris – VetAgroBio Nantes - ECOLE NATIONALE"
-        },
         "https://idp.paris-lavillette.archi.fr/idp/shibboleth": {
             "en": "Ensa Paris-La Villette - Teaching Staff",
             "fr": "Ensa Paris-La Villette - Enseignants"
@@ -15320,6 +15316,10 @@
         "https://passport.escience.cn/idp/shibboleth": {
             "en": "CSTCloud ID",
             "zh": "中国科技云通行证(CSTCloud ID)"
+        },
+        "https://proxy.redclara.net/idp": {
+            "en": "FIEL - RedCLARA (Proxy via discovery)",
+            "es": "FIEL - RedCLARA (Proxy vía discovery)"
         }
     },
     "ng": {
@@ -16978,8 +16978,8 @@
             "pt": "Instituto Português do Desporto e da Juventude"
         },
         "https://idp.ipg.pt/idp/shibboleth": {
-            "en": "Instituto Politécnico da Guarda",
-            "pt": "Instituto Politécnico da Guarda"
+            "en": "Universidade Politécnica da Guarda",
+            "pt": "Universidade Politécnica da Guarda"
         },
         "https://idp.ipiaget.org/idp/shibboleth": {
             "en": "IPiaget",

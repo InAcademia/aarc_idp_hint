@@ -46,5 +46,9 @@
     "https://passport.escience.cn/idp/shibboleth": {
         "en": "CSTCloud ID",
         "zh": "中国科技云通行证(CSTCloud ID)"
+    },
+    "https://proxy.redclara.net/idp": {
+        "en": "FIEL - RedCLARA (Proxy via discovery)",
+        "es": "FIEL - RedCLARA (Proxy vía discovery)"
     }
 }
