@@ -20,6 +20,9 @@
     "https://idp.uet.edu.pk/idp/shibboleth": {
         "en": "University of Engineering and Technology (UET), Lahore Pakistan"
     },
+    "https://idp.uog.edu.pk/idp/shibboleth": {
+        "en": "University of Gujrat, Pakistan"
+    },
     "https://idp.uoh.edu.pk/idp/shibboleth": {
         "en": "The University of Haripur"
     },

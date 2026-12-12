@@ -131,7 +131,7 @@
             "en": "Joseph Haydn Private University"
         },
         "https://idp.kl.ac.at/idp/shibboleth": {
-            "de": "Karl Landsteiner Privatuniversität für Gesundheitswissenschaften",
+            "de": "Karl Landsteiner Privatuniversität",
             "en": "Karl Landsteiner University of Health Sciences"
         },
         "https://idp.kphvie.ac.at/idp/shibboleth": {
@@ -8591,8 +8591,7 @@
     },
     "ee": {
         "http://adfs.ebs.ee/adfs/services/trust": {
-            "en": "Estonian Business School",
-            "et": "Estonian Business School"
+            "en": "http://adfs.ebs.ee/adfs/services/trust"
         },
         "https://auth.ut.ee/idp/saml2/idp/metadata.php": {
             "en": "University of Tartu",
@@ -10683,6 +10682,10 @@
         "https://shibboleth5.utt.fr/idp/shibboleth": {
             "en": "Université de Technologie de Troyes - v5",
             "fr": "Université de Technologie de Troyes - v5"
+        },
+        "https://shibbolethf.cines.fr/idp/shibboleth": {
+            "en": "CINES (FER and ProConnect Federation)",
+            "fr": "CINES (Fédération FER et ProConnect)"
         },
         "https://shibbov3.ephe.fr/idp/shibboleth": {
             "en": "EPHE - Ecole Pratique des Hautes Etudes",
@@ -16377,6 +16380,9 @@
         "https://idp.uet.edu.pk/idp/shibboleth": {
             "en": "University of Engineering and Technology (UET), Lahore Pakistan"
         },
+        "https://idp.uog.edu.pk/idp/shibboleth": {
+            "en": "University of Gujrat, Pakistan"
+        },
         "https://idp.uoh.edu.pk/idp/shibboleth": {
             "en": "The University of Haripur"
         },
@@ -18666,6 +18672,9 @@
         },
         "https://idp.cbe.ac.tz/idp/shibboleth": {
             "en": "College of Business Education - (CBE)"
+        },
+        "https://idp.dmi.ac.tz/idp/shibboleth": {
+            "en": "Dar es salaam Maritime Institute"
         },
         "https://idp.eastc.ac.tz/idp/shibboleth": {
             "en": "Eastern Africa Statistical Training Centre (EASTC)"

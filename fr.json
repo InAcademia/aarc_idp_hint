@@ -1083,6 +1083,10 @@
         "en": "Université de Technologie de Troyes - v5",
         "fr": "Université de Technologie de Troyes - v5"
     },
+    "https://shibbolethf.cines.fr/idp/shibboleth": {
+        "en": "CINES (FER and ProConnect Federation)",
+        "fr": "CINES (Fédération FER et ProConnect)"
+    },
     "https://shibbov3.ephe.fr/idp/shibboleth": {
         "en": "EPHE - Ecole Pratique des Hautes Etudes",
         "fr": "EPHE - Ecole Pratique des Hautes Etudes"

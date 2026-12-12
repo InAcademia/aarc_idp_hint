@@ -1,7 +1,6 @@
 {
     "http://adfs.ebs.ee/adfs/services/trust": {
-        "en": "Estonian Business School",
-        "et": "Estonian Business School"
+        "en": "http://adfs.ebs.ee/adfs/services/trust"
     },
     "https://auth.ut.ee/idp/saml2/idp/metadata.php": {
         "en": "University of Tartu",

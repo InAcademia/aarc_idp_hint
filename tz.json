@@ -5,6 +5,9 @@
     "https://idp.cbe.ac.tz/idp/shibboleth": {
         "en": "College of Business Education - (CBE)"
     },
+    "https://idp.dmi.ac.tz/idp/shibboleth": {
+        "en": "Dar es salaam Maritime Institute"
+    },
     "https://idp.eastc.ac.tz/idp/shibboleth": {
         "en": "Eastern Africa Statistical Training Centre (EASTC)"
     },
