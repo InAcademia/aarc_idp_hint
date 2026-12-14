@@ -63,10 +63,6 @@
         "cs": "Janáčkova akademie múzických umění",
         "en": "Janacek Academy of Music and Performing Arts"
     },
-    "https://eduid.prigo.cz/idp/shibboleth": {
-        "cs": "Vysoká škola PRIGO",
-        "en": "The PRIGO University"
-    },
     "https://eduid.uvn.cz/idp/shibboleth": {
         "cs": "ÚVN Praha",
         "en": "UVN Prague"
