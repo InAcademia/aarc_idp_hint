@@ -14,9 +14,6 @@
     "https://idp.neduet.edu.pk/idp/shibboleth": {
         "en": "NED University of Engineering and Technology"
     },
-    "https://idp.pern.edu.pk/idp/shibboleth": {
-        "en": "Pakistan Education & Research Network"
-    },
     "https://idp.uet.edu.pk/idp/shibboleth": {
         "en": "University of Engineering and Technology (UET), Lahore Pakistan"
     },
@@ -25,9 +22,6 @@
     },
     "https://idp.uoh.edu.pk/idp/shibboleth": {
         "en": "The University of Haripur"
-    },
-    "https://idp2.pern.edu.pk/idp/shibboleth": {
-        "en": "PERN IdP Pakistan"
     },
     "https://sso.nust.edu.pk/idp/shibboleth": {
         "en": "National University of Science & Technology (NUST)"

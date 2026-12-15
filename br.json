@@ -31,6 +31,10 @@
         "en": "UFFS - Universidade Federal da Fronteira Sul",
         "pt-br": "UFFS - Universidade Federal da Fronteira Sul"
     },
+    "https://cafe-homolog.mamiraua.org.br/idp/shibboleth": {
+        "en": "MAMIRAUA - Instituto de Desenvolvimento Sustentavel Mamiraua",
+        "pt-br": "MAMIRAUA - Instituto de Desenvolvimento Sustentavel Mamiraua"
+    },
     "https://cafe-idp.ifma.edu.br/idp/shibboleth": {
         "en": "IFMA - Instituto Federal do Maranhao",
         "pt-br": "IFMA - Instituto Federal do Maranhao"
@@ -234,10 +238,6 @@
     "https://cafe.mackenzie.br/idp/shibboleth": {
         "en": "MACKENZIE - Instituto Presbiteriano Mackenzie",
         "pt-br": "MACKENZIE - Instituto Presbiteriano Mackenzie"
-    },
-    "https://cafe.mamiraua.org.br/idp/shibboleth": {
-        "en": "IDSM - Instituto de Desenvolvimento Sutentavel Mamiraua",
-        "pt-br": "IDSM - Instituto de Desenvolvimento Sutentavel Mamiraua"
     },
     "https://cafe.mcti.gov.br/idp/shibboleth": {
         "en": "MCTI - Ministerio da Ciencia, Tecnologia e Inovacao",

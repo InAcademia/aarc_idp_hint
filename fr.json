@@ -815,10 +815,6 @@
         "en": "ENSAV - Ecole Nationale Supérieure d'Architecture de Versailles",
         "fr": "ENSAV - Ecole Nationale Supérieure d'Architecture de Versailles"
     },
-    "https://idp1.agroparistech.fr/idp/shibboleth": {
-        "en": "AgroParisTech Institut des sciences et des industries du vivant et de l'environnement",
-        "fr": "AgroParisTech Institut des sciences et des industries du vivant et de l'environnement"
-    },
     "https://idp1.ens-paris-saclay.fr/idp/shibboleth": {
         "en": "Ecole Normale Supérieure Paris-Saclay (2)",
         "fr": "Ecole Normale Supérieure Paris-Saclay (2)"
@@ -856,8 +852,8 @@
         "fr": "Universcience-EPPDCSI"
     },
     "https://idp3.agroparistech.fr/idp/shibboleth": {
-        "en": "AgroParisTech",
-        "fr": "AgroParisTech"
+        "en": "AgroParisTech Institut des sciences et des industries du vivant et de l'environnement",
+        "fr": "AgroParisTech Institut des sciences et des industries du vivant et de l'environnement"
     },
     "https://idp3.cyceron.fr/idp/shibboleth": {
         "en": "Cyceron",

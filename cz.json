@@ -51,6 +51,10 @@
         "cs": "Česká zemědělská univerzita v Praze",
         "en": "Czech University of Life Sciences Prague"
     },
+    "https://eduid.eruni.org/idp/shibboleth": {
+        "cs": "Evropská výzkumná univerzita",
+        "en": "European Research University"
+    },
     "https://eduid.fno.cz/idp/shibboleth": {
         "cs": "Fakultní nemocnice Ostrava",
         "en": "University Hospital Ostrava"

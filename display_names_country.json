@@ -619,10 +619,6 @@
             "en": "HELMo University College",
             "fr": "Haute Ecole HELMo"
         },
-        "https://auth.ulb.be/idp": {
-            "en": "Universite Libre de Bruxelles (ULB)",
-            "fr": "Universite Libre de Bruxelles (ULB)"
-        },
         "https://auth.unamur.be/realms/unamur-federation": {
             "en": "University of Namur (Auth)",
             "fr": "Universite de Namur (Auth)"
@@ -973,6 +969,10 @@
             "en": "UFFS - Universidade Federal da Fronteira Sul",
             "pt-br": "UFFS - Universidade Federal da Fronteira Sul"
         },
+        "https://cafe-homolog.mamiraua.org.br/idp/shibboleth": {
+            "en": "MAMIRAUA - Instituto de Desenvolvimento Sustentavel Mamiraua",
+            "pt-br": "MAMIRAUA - Instituto de Desenvolvimento Sustentavel Mamiraua"
+        },
         "https://cafe-idp.ifma.edu.br/idp/shibboleth": {
             "en": "IFMA - Instituto Federal do Maranhao",
             "pt-br": "IFMA - Instituto Federal do Maranhao"
@@ -1176,10 +1176,6 @@
         "https://cafe.mackenzie.br/idp/shibboleth": {
             "en": "MACKENZIE - Instituto Presbiteriano Mackenzie",
             "pt-br": "MACKENZIE - Instituto Presbiteriano Mackenzie"
-        },
-        "https://cafe.mamiraua.org.br/idp/shibboleth": {
-            "en": "IDSM - Instituto de Desenvolvimento Sutentavel Mamiraua",
-            "pt-br": "IDSM - Instituto de Desenvolvimento Sutentavel Mamiraua"
         },
         "https://cafe.mcti.gov.br/idp/shibboleth": {
             "en": "MCTI - Ministerio da Ciencia, Tecnologia e Inovacao",
@@ -5405,6 +5401,10 @@
         "https://eduid.czu.cz/idp/shibboleth": {
             "cs": "Česká zemědělská univerzita v Praze",
             "en": "Czech University of Life Sciences Prague"
+        },
+        "https://eduid.eruni.org/idp/shibboleth": {
+            "cs": "Evropská výzkumná univerzita",
+            "en": "European Research University"
         },
         "https://eduid.fno.cz/idp/shibboleth": {
             "cs": "Fakultní nemocnice Ostrava",
@@ -10411,10 +10411,6 @@
             "en": "ENSAV - Ecole Nationale Supérieure d'Architecture de Versailles",
             "fr": "ENSAV - Ecole Nationale Supérieure d'Architecture de Versailles"
         },
-        "https://idp1.agroparistech.fr/idp/shibboleth": {
-            "en": "AgroParisTech Institut des sciences et des industries du vivant et de l'environnement",
-            "fr": "AgroParisTech Institut des sciences et des industries du vivant et de l'environnement"
-        },
         "https://idp1.ens-paris-saclay.fr/idp/shibboleth": {
             "en": "Ecole Normale Supérieure Paris-Saclay (2)",
             "fr": "Ecole Normale Supérieure Paris-Saclay (2)"
@@ -10452,8 +10448,8 @@
             "fr": "Universcience-EPPDCSI"
         },
         "https://idp3.agroparistech.fr/idp/shibboleth": {
-            "en": "AgroParisTech",
-            "fr": "AgroParisTech"
+            "en": "AgroParisTech Institut des sciences et des industries du vivant et de l'environnement",
+            "fr": "AgroParisTech Institut des sciences et des industries du vivant et de l'environnement"
         },
         "https://idp3.cyceron.fr/idp/shibboleth": {
             "en": "Cyceron",
@@ -16370,9 +16366,6 @@
         "https://idp.neduet.edu.pk/idp/shibboleth": {
             "en": "NED University of Engineering and Technology"
         },
-        "https://idp.pern.edu.pk/idp/shibboleth": {
-            "en": "Pakistan Education & Research Network"
-        },
         "https://idp.uet.edu.pk/idp/shibboleth": {
             "en": "University of Engineering and Technology (UET), Lahore Pakistan"
         },
@@ -16381,9 +16374,6 @@
         },
         "https://idp.uoh.edu.pk/idp/shibboleth": {
             "en": "The University of Haripur"
-        },
-        "https://idp2.pern.edu.pk/idp/shibboleth": {
-            "en": "PERN IdP Pakistan"
         },
         "https://sso.nust.edu.pk/idp/shibboleth": {
             "en": "National University of Science & Technology (NUST)"
@@ -18652,6 +18642,10 @@
         "https://yetkim.ticaret.edu.tr/idp/shibboleth": {
             "en": "Istanbul Ticaret University",
             "tr": "İstanbul Ticaret Üniversitesi"
+        },
+        "https://yetkim.yildiz.edu.tr/idp/shibboleth": {
+            "en": "Yildiz Technical University",
+            "tr": "Yıldız Teknik Üniversitesi"
         },
         "https://yetkimidp.isikun.edu.tr/idp/shibboleth": {
             "en": "FMV Işık University",
