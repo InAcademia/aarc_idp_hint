@@ -175,5 +175,8 @@
     },
     "https://idp.zamsut.edu.ng/idp/shibboleth": {
         "en": "Zamfara State University, Talata Mafara"
+    },
+    "https://noun.hosted.eduid.ng/saml2/idp/metadata.php": {
+        "en": "National Open University Of Nigeria"
     }
 }

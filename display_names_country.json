@@ -1453,10 +1453,6 @@
             "en": "IFAP - Instituto Federal do Amapa",
             "pt-br": "IFAP - Instituto Federal do Amapa"
         },
-        "https://idp-cafe.cemaden.gov.br/idp/shibboleth": {
-            "en": "CEMADEN - Centro Nac Monit e Alertas de Desastres Naturais",
-            "pt-br": "CEMADEN - Centro Nac Monit e Alertas de Desastres Naturais"
-        },
         "https://idp-cafe.cp2.g12.br/idp/shibboleth": {
             "en": "CP2 - Colegio Pedro II",
             "pt-br": "CP2 - Colegio Pedro II"
@@ -1564,6 +1560,10 @@
         "https://idp.ceitec-sa.com/idp/shibboleth": {
             "en": "CEITEC - Centro Nacional de Tecnologia Eletronica Avancada",
             "pt-br": "CEITEC - Centro Nacional de Tecnologia Eletronica Avancada"
+        },
+        "https://idp.cemaden.gov.br/idp/shibboleth": {
+            "en": "CEMADEN - Centro Nacional de Monitoramento e Alertas de Desastres Naturais",
+            "pt-br": "CEMADEN - Centro Nacional de Monitoramento e Alertas de Desastres Naturais"
         },
         "https://idp.ceuma.br/idp/shibboleth": {
             "en": "CEUMA - Universidade CEUMA",
@@ -8589,6 +8589,9 @@
         "http://adfs.ebs.ee/adfs/services/trust": {
             "en": "http://adfs.ebs.ee/adfs/services/trust"
         },
+        "https://auth.emu.ee": {
+            "en": "https://auth.emu.ee"
+        },
         "https://auth.ut.ee/idp/saml2/idp/metadata.php": {
             "en": "University of Tartu",
             "et": "Tartu Ülikool"
@@ -8632,8 +8635,7 @@
             "et": "Eesti Muusika- ja Teatriakadeemia"
         },
         "https://taat2.tktk.ee/simplesamlphp/saml2/idp/metadata.php": {
-            "en": "Tallinna Tehnikakõrgkool",
-            "et": "TTK University of Applied Sciences"
+            "en": "https://taat2.tktk.ee/simplesamlphp/saml2/idp/metadata.php"
         },
         "https://taatleja.eenet.ee/sso/saml2/idp/metadata.php": {
             "en": "https://taatleja.eenet.ee/sso/saml2/idp/metadata.php",
@@ -10779,10 +10781,6 @@
             "en": "FMSH Fondation Maison des Sciences de l'Homme",
             "fr": "FMSH Fondation Maison des Sciences de l'Homme"
         },
-        "https://ucoshib.uco.fr/idp/shibboleth": {
-            "en": "Université Catholique de l'Ouest",
-            "fr": "UCO."
-        },
         "https://upnidp2.parisnanterre.fr/idp/shibboleth": {
             "en": "University Paris Nanterre",
             "fr": "Université Paris Nanterre"
@@ -11425,8 +11423,8 @@
             "hu": "Csillagászati és Földtudományi Kutatóközpont"
         },
         "https://idp.dkf.hu/simplesaml": {
-            "en": "Digitális Kormányzati Fejlesztés és Projektmenedzsment Kft 2025 (DKF)",
-            "hu": "Digitális Kormányzati Fejlesztés és Projektmenedzsment Kft 2025 (DKF)"
+            "en": "DKF Kft",
+            "hu": "DKF Kft"
         },
         "https://idp.drhe.hu/simplesaml/saml2/idp/metadata.php": {
             "en": "Debrecen Reformed Theological University",
@@ -15494,6 +15492,9 @@
         },
         "https://idp.zamsut.edu.ng/idp/shibboleth": {
             "en": "Zamfara State University, Talata Mafara"
+        },
+        "https://noun.hosted.eduid.ng/saml2/idp/metadata.php": {
+            "en": "National Open University Of Nigeria"
         }
     },
     "nl": {

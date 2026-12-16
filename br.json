@@ -515,10 +515,6 @@
         "en": "IFAP - Instituto Federal do Amapa",
         "pt-br": "IFAP - Instituto Federal do Amapa"
     },
-    "https://idp-cafe.cemaden.gov.br/idp/shibboleth": {
-        "en": "CEMADEN - Centro Nac Monit e Alertas de Desastres Naturais",
-        "pt-br": "CEMADEN - Centro Nac Monit e Alertas de Desastres Naturais"
-    },
     "https://idp-cafe.cp2.g12.br/idp/shibboleth": {
         "en": "CP2 - Colegio Pedro II",
         "pt-br": "CP2 - Colegio Pedro II"
@@ -626,6 +622,10 @@
     "https://idp.ceitec-sa.com/idp/shibboleth": {
         "en": "CEITEC - Centro Nacional de Tecnologia Eletronica Avancada",
         "pt-br": "CEITEC - Centro Nacional de Tecnologia Eletronica Avancada"
+    },
+    "https://idp.cemaden.gov.br/idp/shibboleth": {
+        "en": "CEMADEN - Centro Nacional de Monitoramento e Alertas de Desastres Naturais",
+        "pt-br": "CEMADEN - Centro Nacional de Monitoramento e Alertas de Desastres Naturais"
     },
     "https://idp.ceuma.br/idp/shibboleth": {
         "en": "CEUMA - Universidade CEUMA",

@@ -2,6 +2,9 @@
     "http://adfs.ebs.ee/adfs/services/trust": {
         "en": "http://adfs.ebs.ee/adfs/services/trust"
     },
+    "https://auth.emu.ee": {
+        "en": "https://auth.emu.ee"
+    },
     "https://auth.ut.ee/idp/saml2/idp/metadata.php": {
         "en": "University of Tartu",
         "et": "Tartu Ülikool"
@@ -45,8 +48,7 @@
         "et": "Eesti Muusika- ja Teatriakadeemia"
     },
     "https://taat2.tktk.ee/simplesamlphp/saml2/idp/metadata.php": {
-        "en": "Tallinna Tehnikakõrgkool",
-        "et": "TTK University of Applied Sciences"
+        "en": "https://taat2.tktk.ee/simplesamlphp/saml2/idp/metadata.php"
     },
     "https://taatleja.eenet.ee/sso/saml2/idp/metadata.php": {
         "en": "https://taatleja.eenet.ee/sso/saml2/idp/metadata.php",
