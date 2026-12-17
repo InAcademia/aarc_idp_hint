@@ -1,18 +1,24 @@
 {
     "https://idp.bahria.edu.pk/idp/shibboleth": {
-        "en": "Bahria University Pakistan"
+        "en": "Bahria University, Pakistan"
     },
     "https://idp.bbsul.edu.pk/idp/shibboleth": {
-        "en": "Benazir Bhutto Shaheed University Lyari, Karachi Pakistan"
+        "en": "Benazir Bhutto Shaheed University Lyari, Pakistan"
     },
     "https://idp.comsats.edu.pk/idp/shibboleth": {
-        "en": "COMSATS University Islamabad (CUI)"
+        "en": "COMSATS University Islamabad (CUI), Pakistan"
+    },
+    "https://idp.duhs.edu.pk/idp/shibboleth": {
+        "en": "Dow University of Health Sciences (DUHS), Pakistan"
     },
     "https://idp.hec.gov.pk/idp/shibboleth": {
         "en": "Higher Education Commission, Pakistan"
     },
+    "https://idp.iba-suk.edu.pk/idp/shibboleth": {
+        "en": "Sukkur IBA University, Pakistan"
+    },
     "https://idp.neduet.edu.pk/idp/shibboleth": {
-        "en": "NED University of Engineering and Technology"
+        "en": "NED University of Engineering and Technology, Pakistan"
     },
     "https://idp.uet.edu.pk/idp/shibboleth": {
         "en": "University of Engineering and Technology (UET), Lahore Pakistan"
@@ -21,9 +27,9 @@
         "en": "University of Gujrat, Pakistan"
     },
     "https://idp.uoh.edu.pk/idp/shibboleth": {
-        "en": "The University of Haripur"
+        "en": "University of Haripur, Pakistan"
     },
     "https://sso.nust.edu.pk/idp/shibboleth": {
-        "en": "National University of Science & Technology (NUST)"
+        "en": "National University of Science & Technology (NUST), Pakistan"
     }
 }

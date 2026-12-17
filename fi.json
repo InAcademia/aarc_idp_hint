@@ -188,10 +188,6 @@
         "sv": "Räddningsinstitutet"
     },
     "https://tunnistus.polamk.fi/idp/shibboleth": {
-        "en": "Police University College PENDING",
-        "sv": "Polisyrkeshögskolan FÖRVÄNTA"
-    },
-    "https://tunnistus.smedu.fi/idp/shibboleth": {
         "en": "Police University College",
         "sv": "Polisyrkeshögskolan"
     },

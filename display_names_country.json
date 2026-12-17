@@ -619,6 +619,10 @@
             "en": "HELMo University College",
             "fr": "Haute Ecole HELMo"
         },
+        "https://auth.ulb.be/idp": {
+            "en": "Universite Libre de Bruxelles (ULB)",
+            "fr": "Universite Libre de Bruxelles (ULB)"
+        },
         "https://auth.unamur.be/realms/unamur-federation": {
             "en": "University of Namur (Auth)",
             "fr": "Universite de Namur (Auth)"
@@ -8610,27 +8614,7 @@
         "https://passwd.tlu.ee/taatauth/saml2/idp/metadata.php": {
             "en": "https://passwd.tlu.ee/taatauth/saml2/idp/metadata.php"
         },
-        "https://simplesaml.eek.ee/saml2/idp/metadata.php": {
-            "en": "Estonian Entrepreneurship University Of Applied Sciences",
-            "et": "Eesti Ettevõtluskõrgkool Mainor"
-        },
-        "https://sisekaitse.ois.ee/simplesamlphp/saml2/idp/metadata.php": {
-            "en": "Estonian Academy of Security Sciences",
-            "et": "Sisekaitseakadeemia"
-        },
-        "https://siseveeb.nooruse.ee/sso/saml2/idp/metadata.php": {
-            "en": "Tartu Healthcare College",
-            "et": "Tartu Tervishoiu Kõrgkool"
-        },
-        "https://sts.windows.net/85a5c3b9-b2bd-4bbc-ad62-7a0e4d77e87f/": {
-            "en": "EMKTS Microsoft ENTRA",
-            "et": "EMKTS Microsoft ENTRA"
-        },
         "https://taat.eamt.ee/simplesaml/module.php/saml/idp/metadata": {
-            "en": "Estonian Academy of Music and Theatre",
-            "et": "Eesti Muusika- ja Teatriakadeemia"
-        },
-        "https://taat.eamt.ee/taat/saml2/idp/metadata.php": {
             "en": "Estonian Academy of Music and Theatre",
             "et": "Eesti Muusika- ja Teatriakadeemia"
         },
@@ -9584,10 +9568,6 @@
             "sv": "Räddningsinstitutet"
         },
         "https://tunnistus.polamk.fi/idp/shibboleth": {
-            "en": "Police University College PENDING",
-            "sv": "Polisyrkeshögskolan FÖRVÄNTA"
-        },
-        "https://tunnistus.smedu.fi/idp/shibboleth": {
             "en": "Police University College",
             "sv": "Polisyrkeshögskolan"
         },
@@ -16346,6 +16326,59 @@
             "en": "Tuakiri Virtual Home"
         }
     },
+    "om": {
+        "http://adfs.muscatuniversity.edu.om/adfs/services/trust": {
+            "en": "MUSCAT UNIVERSITY"
+        },
+        "http://adfs.otc.edu.om/adfs/services/trust": {
+            "en": "Oman Tourism College"
+        },
+        "http://adfs.squ.edu.om/adfs/services/trust": {
+            "en": "Sultan Qaboos University"
+        },
+        "http://lync.mec.edu.om/adfs/services/trust": {
+            "en": "Middle East College"
+        },
+        "https://accounts.google.com/o/saml2?idpid=C02afc2g7": {
+            "en": "University of Technology and Applied Sciences"
+        },
+        "https://idp.css.edu.om/idp": {
+            "en": "College of Shari'a Sciences (shibb)"
+        },
+        "https://idp.du.edu.om/idp": {
+            "en": "Dhofar University (shibboleth_IDP)"
+        },
+        "https://idp.majlisoman.om/idp": {
+            "en": "Majlis Oman"
+        },
+        "https://idp.met.gov.om/idp": {
+            "en": "Directorate General Of Meteorology"
+        },
+        "https://idp.omren.om/idp": {
+            "en": "Oman Research and Education Network (Shibboleth)"
+        },
+        "https://idp.squ.edu.om/idp": {
+            "en": "Sultan Qaboos University (shibboleth)"
+        },
+        "https://idp.uob.edu.om/idp": {
+            "en": "University of Buraimi (shibboleth)"
+        },
+        "https://idp01.buc.edu.om/idp/shibboleth": {
+            "en": "Al Buraimi University College (shibboleth)"
+        },
+        "https://idpomren.asds.edu.om/idp": {
+            "en": "Academy of Strategic and Defence Studies (shibboleth)"
+        },
+        "https://idpomren.hct.edu.om/idp": {
+            "en": "University of Technology and Applied Sciences - Muscat (shibboleth)"
+        },
+        "https://idpomren.mtc.edu.om/idp": {
+            "en": "Military Technology College IDP"
+        },
+        "https://idpomren.su.edu.om/idp": {
+            "en": "Sohar University IDP (OMREN Federation)"
+        }
+    },
     "org": {
         "https://idp.somaliren.org.so/idp/shibboleth": {
             "en": "Somali Research and Education Network"
@@ -16353,19 +16386,25 @@
     },
     "pk": {
         "https://idp.bahria.edu.pk/idp/shibboleth": {
-            "en": "Bahria University Pakistan"
+            "en": "Bahria University, Pakistan"
         },
         "https://idp.bbsul.edu.pk/idp/shibboleth": {
-            "en": "Benazir Bhutto Shaheed University Lyari, Karachi Pakistan"
+            "en": "Benazir Bhutto Shaheed University Lyari, Pakistan"
         },
         "https://idp.comsats.edu.pk/idp/shibboleth": {
-            "en": "COMSATS University Islamabad (CUI)"
+            "en": "COMSATS University Islamabad (CUI), Pakistan"
+        },
+        "https://idp.duhs.edu.pk/idp/shibboleth": {
+            "en": "Dow University of Health Sciences (DUHS), Pakistan"
         },
         "https://idp.hec.gov.pk/idp/shibboleth": {
             "en": "Higher Education Commission, Pakistan"
         },
+        "https://idp.iba-suk.edu.pk/idp/shibboleth": {
+            "en": "Sukkur IBA University, Pakistan"
+        },
         "https://idp.neduet.edu.pk/idp/shibboleth": {
-            "en": "NED University of Engineering and Technology"
+            "en": "NED University of Engineering and Technology, Pakistan"
         },
         "https://idp.uet.edu.pk/idp/shibboleth": {
             "en": "University of Engineering and Technology (UET), Lahore Pakistan"
@@ -16374,10 +16413,10 @@
             "en": "University of Gujrat, Pakistan"
         },
         "https://idp.uoh.edu.pk/idp/shibboleth": {
-            "en": "The University of Haripur"
+            "en": "University of Haripur, Pakistan"
         },
         "https://sso.nust.edu.pk/idp/shibboleth": {
-            "en": "National University of Science & Technology (NUST)"
+            "en": "National University of Science & Technology (NUST), Pakistan"
         }
     },
     "pl": {
@@ -17922,41 +17961,6 @@
         "https://sso.ukf.sk/idp/shibboleth": {
             "en": "Constantine the Philosopher University in Nitra",
             "sk": "Univerzita Konštantína Filozofa v Nitre"
-        }
-    },
-    "tg": {
-        "https://defitech.togorer.eduid.africa/saml2/idp/metadata.php": {
-            "en": "DEFITECH"
-        },
-        "https://eamau228.togorer.eduid.africa/saml2/idp/metadata.php": {
-            "en": "EAMAU"
-        },
-        "https://ecoledescadrestogo.togorer.eduid.africa/saml2/idp/metadata.php": {
-            "en": "ECOLE DES CADRES TOGO"
-        },
-        "https://esagnde.togorer.eduid.africa/saml2/idp/metadata.php": {
-            "en": "ESAG-NDE"
-        },
-        "https://esatg.togorer.eduid.africa/saml2/idp/metadata.php": {
-            "en": "ESA"
-        },
-        "https://esiba.togorer.eduid.africa/saml2/idp/metadata.php": {
-            "en": "ESIBA"
-        },
-        "https://formatec.togorer.eduid.africa/saml2/idp/metadata.php": {
-            "en": "FORMATEC"
-        },
-        "https://iaitogo.togorer.eduid.africa/saml2/idp/metadata.php": {
-            "en": "Institut Africain d'Informatique, Représentation du Togo (IAI-TOGO)"
-        },
-        "https://nrentogostaff.togorer.eduid.africa/saml2/idp/metadata.php": {
-            "en": "TogoRER"
-        },
-        "https://proxy.eduid.tg/idp/saml2": {
-            "en": "eduID.tg Federation"
-        },
-        "https://univucao.togorer.eduid.africa/saml2/idp/metadata.php": {
-            "en": "Université Catholique de l'Afrique de l'Ouest - Unité Universitaire au Togo"
         }
     },
     "tr": {
@@ -22548,9 +22552,6 @@
         },
         "https://idp.wpunj.edu/idp/shibboleth": {
             "en": "William Paterson University"
-        },
-        "https://idp.wvu.edu/idp/shibboleth": {
-            "en": "Legacy West Virginia University"
         },
         "https://idp01.broadinstitute.org/idp/shibboleth": {
             "en": "Broad Institute of MIT and Harvard"

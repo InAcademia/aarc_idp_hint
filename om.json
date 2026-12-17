@@ -1,27 +1,9 @@
 {
-    "http://adfs.asu.edu.om/adfs/services/trust": {
-        "en": "A’Sharqiyah University"
-    },
-    "http://adfs.imco.edu.om/adfs/services/trust": {
-        "en": "International Maritime College Oman (IMCO)"
-    },
-    "http://adfs.mcbs.edu.om/adfs/services/trust": {
-        "en": "Modern College of Business & Science"
-    },
     "http://adfs.muscatuniversity.edu.om/adfs/services/trust": {
         "en": "MUSCAT UNIVERSITY"
     },
-    "http://adfs.ndc.edu.om/adfs/services/trust": {
-        "en": "National Defense College"
-    },
-    "http://adfs.nu.edu.om/adfs/services/trust": {
-        "en": "National University of Science and Technology"
-    },
     "http://adfs.otc.edu.om/adfs/services/trust": {
         "en": "Oman Tourism College"
-    },
-    "http://adfs.sct.edu.om/adfs/services/trust": {
-        "en": "University of Technology and Applied Sciences - Salalah"
     },
     "http://adfs.squ.edu.om/adfs/services/trust": {
         "en": "Sultan Qaboos University"
@@ -31,9 +13,6 @@
     },
     "https://accounts.google.com/o/saml2?idpid=C02afc2g7": {
         "en": "University of Technology and Applied Sciences"
-    },
-    "https://idp.act.edu.om/idp": {
-        "en": "University of Technology and Applied Sciences - Al Musanna (shibboleth)"
     },
     "https://idp.css.edu.om/idp": {
         "en": "College of Shari'a Sciences (shibb)"
@@ -53,17 +32,11 @@
     "https://idp.squ.edu.om/idp": {
         "en": "Sultan Qaboos University (shibboleth)"
     },
-    "https://idp.unizwa.edu.om/idp": {
-        "en": "University of Nizwa(shibboleth)"
-    },
     "https://idp.uob.edu.om/idp": {
         "en": "University of Buraimi (shibboleth)"
     },
     "https://idp01.buc.edu.om/idp/shibboleth": {
         "en": "Al Buraimi University College (shibboleth)"
-    },
-    "https://idp02.ibrict.edu.om/idp": {
-        "en": "University of Technology and Applied Science - Ibri (Shibboleth)"
     },
     "https://idpomren.asds.edu.om/idp": {
         "en": "Academy of Strategic and Defence Studies (shibboleth)"
@@ -71,20 +44,8 @@
     "https://idpomren.hct.edu.om/idp": {
         "en": "University of Technology and Applied Sciences - Muscat (shibboleth)"
     },
-    "https://idpomren.ict.edu.om/idp": {
-        "en": "University of technology and applied science, ibra (shibboleth)"
-    },
-    "https://idpomren.majancollege.edu.om/idp": {
-        "en": "Majan University College(shibboleth)"
-    },
     "https://idpomren.mtc.edu.om/idp": {
-        "en": "Military Technological College (shibboleth)"
-    },
-    "https://idpomren.muscatcollege.edu.om/idp": {
-        "en": "Muscat College (shibboleth)"
-    },
-    "https://idpomren.nct.edu.om/idp": {
-        "en": "University of Technology and Applied Sciences - Nizwa (shibboleth)"
+        "en": "Military Technology College IDP"
     },
     "https://idpomren.su.edu.om/idp": {
         "en": "Sohar University IDP (OMREN Federation)"

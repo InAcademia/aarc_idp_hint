@@ -12,6 +12,10 @@
         "en": "HELMo University College",
         "fr": "Haute Ecole HELMo"
     },
+    "https://auth.ulb.be/idp": {
+        "en": "Universite Libre de Bruxelles (ULB)",
+        "fr": "Universite Libre de Bruxelles (ULB)"
+    },
     "https://auth.unamur.be/realms/unamur-federation": {
         "en": "University of Namur (Auth)",
         "fr": "Universite de Namur (Auth)"

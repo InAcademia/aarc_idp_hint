@@ -641,9 +641,6 @@
     "https://idp.wpunj.edu/idp/shibboleth": {
         "en": "William Paterson University"
     },
-    "https://idp.wvu.edu/idp/shibboleth": {
-        "en": "Legacy West Virginia University"
-    },
     "https://idp01.broadinstitute.org/idp/shibboleth": {
         "en": "Broad Institute of MIT and Harvard"
     },
