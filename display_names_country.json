@@ -12430,6 +12430,9 @@
         "https://idp.modyuniversity.ac.in/idp/shibboleth": {
             "en": "Mody University of Science and Technology"
         },
+        "https://idp.mpkv.ac.in/idp/shibboleth": {
+            "en": "Mahatma Phule Krishi Vidyapeeth Rahuri"
+        },
         "https://idp.mrsptu.ac.in/idp/shibboleth": {
             "en": "Maharaja Ranjit Singh Punjab Technical University"
         },
@@ -12495,6 +12498,9 @@
         },
         "https://idp.nimhans.ac.in/idp/shibboleth": {
             "en": "National Institute of Mental Health and Neuro Science"
+        },
+        "https://idp.niperahm.ac.in/idp/shibboleth": {
+            "en": "National Institute of Pharmaceutical Education and Research (NIPER) Ahmedabad"
         },
         "https://idp.niperrbl.ac.in/idp/shibboleth": {
             "en": "National Institute of Pharmaceutical Education and Research-Raebareli"
@@ -12579,6 +12585,9 @@
         },
         "https://idp.paavai.edu.in/idp/shibboleth": {
             "en": "Paavai Engineering College"
+        },
+        "https://idp.pdkv.ac.in/idp/shibboleth": {
+            "en": "Dr. Panjabrao Deshmukh Krishi Vidyapeeth"
         },
         "https://idp.pec.edu.in/idp/shibboleth": {
             "en": "Punjab Engineering College"
@@ -15242,10 +15251,6 @@
         }
     },
     "net": {
-        "https://aaaa.cstcloud.cn/saml/idp": {
-            "en": "SDG AAI",
-            "zh": "SDG统一认证系统"
-        },
         "https://aai.goscloud.net/saml/idp": {
             "en": "GOSC AAI",
             "zh": "GOSC AAI"
@@ -15701,10 +15706,6 @@
         "https://login.tudelft.nl/sso/saml2/idp/metadata.php": {
             "en": "Delft University of Technology",
             "nl": "Technische Universiteit Delft"
-        },
-        "https://login.uaccess.leidenuniv.nl/nidp/saml2/metadata": {
-            "en": "Leiden University",
-            "nl": "Universiteit Leiden"
         },
         "https://login.uu.nl/nidp/saml2/metadata": {
             "en": "Utrecht University",
@@ -16175,8 +16176,8 @@
             "nl": "ROC van Amsterdam - Flevoland en het VOvA"
         },
         "https://sts.windows.net/ca2a7f76-dbd7-4ec0-9108-6b3d524fb7c8/": {
-            "en": "Leiden University (Entra)",
-            "nl": "Universiteit Leiden (Entra)"
+            "en": "Leiden University",
+            "nl": "Universiteit Leiden"
         },
         "https://sts.windows.net/cc7df247-60ce-4a0f-9d75-704cf60efc64/": {
             "en": "Eindhoven University of Technology",
@@ -17961,6 +17962,41 @@
         "https://sso.ukf.sk/idp/shibboleth": {
             "en": "Constantine the Philosopher University in Nitra",
             "sk": "Univerzita Konštantína Filozofa v Nitre"
+        }
+    },
+    "tg": {
+        "https://defitech.togorer.eduid.africa/saml2/idp/metadata.php": {
+            "en": "DEFITECH"
+        },
+        "https://eamau228.togorer.eduid.africa/saml2/idp/metadata.php": {
+            "en": "EAMAU"
+        },
+        "https://ecoledescadrestogo.togorer.eduid.africa/saml2/idp/metadata.php": {
+            "en": "ECOLE DES CADRES TOGO"
+        },
+        "https://esagnde.togorer.eduid.africa/saml2/idp/metadata.php": {
+            "en": "ESAG-NDE"
+        },
+        "https://esatg.togorer.eduid.africa/saml2/idp/metadata.php": {
+            "en": "ESA"
+        },
+        "https://esiba.togorer.eduid.africa/saml2/idp/metadata.php": {
+            "en": "ESIBA"
+        },
+        "https://formatec.togorer.eduid.africa/saml2/idp/metadata.php": {
+            "en": "FORMATEC"
+        },
+        "https://iaitogo.togorer.eduid.africa/saml2/idp/metadata.php": {
+            "en": "Institut Africain d'Informatique, Représentation du Togo (IAI-TOGO)"
+        },
+        "https://nrentogostaff.togorer.eduid.africa/saml2/idp/metadata.php": {
+            "en": "TogoRER"
+        },
+        "https://proxy.eduid.tg/idp/saml2": {
+            "en": "eduID.tg Federation"
+        },
+        "https://univucao.togorer.eduid.africa/saml2/idp/metadata.php": {
+            "en": "Université Catholique de l'Afrique de l'Ouest - Unité Universitaire au Togo"
         }
     },
     "tr": {
@@ -22879,9 +22915,6 @@
         },
         "https://shibboleth.liberty.edu/idp/shibboleth": {
             "en": "Liberty University"
-        },
-        "https://shibboleth.louisville.edu/idp": {
-            "en": "University of Louisville"
         },
         "https://shibboleth.main.ad.rit.edu/idp/shibboleth": {
             "en": "Rochester Institute of Technology"
