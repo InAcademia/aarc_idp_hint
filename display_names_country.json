@@ -781,9 +781,6 @@
         "https://sts.windows.net/1c8ac413-4f2b-43dd-bb81-c63810aed841/": {
             "en": "Haute Ecole Libre de Bruxelles Ilya Prigogine"
         },
-        "https://sts.windows.net/2d5e4aeb-342c-4a81-9613-e9c0294096ae/": {
-            "en": "Royal Museum of Fine Arts of Belgium"
-        },
         "https://sts.windows.net/87e1ebea-019b-4e5e-98bf-6353dbb05c30/": {
             "en": "Catholic Education Flanders",
             "nl": "Katholiek Onderwijs Vlaanderen"
@@ -15304,6 +15301,9 @@
         "https://ekokonnect.hosted.eduid.ng/saml2/idp/metadata.php": {
             "en": "Eko-Konnect Research and Education Initiative"
         },
+        "https://fuez.hosted.eduid.ng/saml2/idp/metadata.php": {
+            "en": "Federal University of Education Zaria"
+        },
         "https://idp.aaau.edu.ng/idp/shibboleth": {
             "en": "African Aviation and Aerospace University, Abuja"
         },
@@ -16406,6 +16406,9 @@
         },
         "https://idp.neduet.edu.pk/idp/shibboleth": {
             "en": "NED University of Engineering and Technology, Pakistan"
+        },
+        "https://idp.nsu.edu.pk/idp/shibboleth": {
+            "en": "National Skills University Islamabad, Pakistan"
         },
         "https://idp.uet.edu.pk/idp/shibboleth": {
             "en": "University of Engineering and Technology (UET), Lahore Pakistan"

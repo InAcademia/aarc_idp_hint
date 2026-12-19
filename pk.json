@@ -20,6 +20,9 @@
     "https://idp.neduet.edu.pk/idp/shibboleth": {
         "en": "NED University of Engineering and Technology, Pakistan"
     },
+    "https://idp.nsu.edu.pk/idp/shibboleth": {
+        "en": "National Skills University Islamabad, Pakistan"
+    },
     "https://idp.uet.edu.pk/idp/shibboleth": {
         "en": "University of Engineering and Technology (UET), Lahore Pakistan"
     },
