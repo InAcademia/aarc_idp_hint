@@ -1450,6 +1450,10 @@
             "en": "CEUB - Centro Universitario de Brasilia",
             "pt-br": "CEUB - Centro Universitario de Brasilia"
         },
+        "https://hibonite.fapesp.br/idp/shibboleth": {
+            "en": "FAPESP - Fundacao de Amparo a Pesquisa de Sao Paulo",
+            "pt-br": "FAPESP - Fundacao de Amparo a Pesquisa de Sao Paulo"
+        },
         "https://idp-atualizado.ifap.edu.br/idp/shibboleth": {
             "en": "IFAP - Instituto Federal do Amapa",
             "pt-br": "IFAP - Instituto Federal do Amapa"
@@ -12451,6 +12455,9 @@
         "https://idp.mzu.edu.in/idp/shibboleth": {
             "en": "Mizoram University"
         },
+        "https://idp.naarm.org.in/idp/shibboleth": {
+            "en": "ICAR-National Academy of Agricultural Research Management"
+        },
         "https://idp.nagalanduniversity.ac.in/idp/shibboleth": {
             "en": "Nagaland University"
         },
@@ -12483,6 +12490,9 @@
         },
         "https://idp.nif.org.in/idp/shibboleth": {
             "en": "National Innovation Foundation - India"
+        },
+        "https://idp.nifmd.res.in/idp/shibboleth": {
+            "en": "ICAR International Centre for Foot and Mouth Disease"
         },
         "https://idp.nift.ac.in/idp/shibboleth": {
             "en": "National Institute Of Fashion Technology"
@@ -17014,7 +17024,7 @@
             "pt": "Instituto Português do Desporto e da Juventude"
         },
         "https://idp.ipg.pt/idp/shibboleth": {
-            "en": "Universidade Politécnica da Guarda",
+            "en": "Polytechnic University of Guarda",
             "pt": "Universidade Politécnica da Guarda"
         },
         "https://idp.ipiaget.org/idp/shibboleth": {

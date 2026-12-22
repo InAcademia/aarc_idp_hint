@@ -689,6 +689,9 @@
     "https://idp.mzu.edu.in/idp/shibboleth": {
         "en": "Mizoram University"
     },
+    "https://idp.naarm.org.in/idp/shibboleth": {
+        "en": "ICAR-National Academy of Agricultural Research Management"
+    },
     "https://idp.nagalanduniversity.ac.in/idp/shibboleth": {
         "en": "Nagaland University"
     },
@@ -721,6 +724,9 @@
     },
     "https://idp.nif.org.in/idp/shibboleth": {
         "en": "National Innovation Foundation - India"
+    },
+    "https://idp.nifmd.res.in/idp/shibboleth": {
+        "en": "ICAR International Centre for Foot and Mouth Disease"
     },
     "https://idp.nift.ac.in/idp/shibboleth": {
         "en": "National Institute Of Fashion Technology"
