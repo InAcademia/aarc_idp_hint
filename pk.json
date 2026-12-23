@@ -32,6 +32,9 @@
     "https://idp.uoh.edu.pk/idp/shibboleth": {
         "en": "University of Haripur, Pakistan"
     },
+    "https://idp.uos.edu.pk/idp/shibboleth": {
+        "en": "University of Sargodha, Pakistan"
+    },
     "https://sso.nust.edu.pk/idp/shibboleth": {
         "en": "National University of Science & Technology (NUST), Pakistan"
     }

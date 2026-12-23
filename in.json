@@ -89,6 +89,9 @@
     "https://idp.ametuniv.ac.in/idp/shibboleth": {
         "en": "AMET University"
     },
+    "https://idp.amu.ac.in/idp/shibboleth": {
+        "en": "Aligarh Muslim University"
+    },
     "https://idp.angrau.ac.in/idp/shibboleth": {
         "en": "Acharya N. G. Ranga Agricultural University"
     },
@@ -179,6 +182,9 @@
     "https://idp.caluniv.ac.in/idp/shibboleth": {
         "en": "University of Calcutta"
     },
+    "https://idp.ccari.res.in/idp/shibboleth": {
+        "en": "ICAR–Central Coastal Agricultural Research Institute"
+    },
     "https://idp.ccras.org.in/idp/shibboleth": {
         "en": "Council for Research in Ayurvedic Sciences (CCRAS)"
     },
@@ -211,6 +217,9 @@
     },
     "https://idp.cottonuniversity.ac.in/idp/shibboleth": {
         "en": "cotton university"
+    },
+    "https://idp.cpcri.gov.in/idp/shibboleth": {
+        "en": "ICAR-Central Plantation Crops Research Institute"
     },
     "https://idp.csauk.ac.in/idp/shibboleth": {
         "en": "Chandra Shekhar Azad University Of Agriculture And Technology"
@@ -694,6 +703,9 @@
     },
     "https://idp.nagalanduniversity.ac.in/idp/shibboleth": {
         "en": "Nagaland University"
+    },
+    "https://idp.nau.in/idp/shibboleth": {
+        "en": "Navsari Agricultural University"
     },
     "https://idp.nbrc.ac.in/idp/shibboleth": {
         "en": "National Brain Research Centre"
