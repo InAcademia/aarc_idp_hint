@@ -4514,6 +4514,7 @@
     "https://login.uu.nl/nidp/saml2/metadata": "Utrecht University",
     "https://login.uw.edu.pl/idp": "University of Warsaw",
     "https://login.uwasa.fi/idp/shibboleth": "University of Vaasa",
+    "https://login.uwec.edu/idp/shibboleth": "University of Wisconsin - Eau Claire",
     "https://login.vrz-nrw.de/nidp/saml2/metadata": "Detmold University of Music",
     "https://login.w-hs.de/idp/shibboleth": "Westfälische Hochschule, University of Applied Sciences",
     "https://login.weill.cornell.edu/idp": "Weill Cornell Medicine",
