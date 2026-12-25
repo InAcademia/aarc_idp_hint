@@ -474,6 +474,10 @@
         "en": "Kyoto Pharmaceutical University",
         "ja": "京都薬科大学"
     },
+    "https://kyudent.ex-tic.com/auth/gakunin/saml2/assertions": {
+        "en": "Kyushu Dental University",
+        "ja": "九州歯科大学"
+    },
     "https://ldap.fukuyama-u.ac.jp/idp/shibboleth": {
         "en": "Fukuyama University",
         "ja": "福山大学"
