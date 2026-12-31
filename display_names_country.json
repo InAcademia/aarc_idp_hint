@@ -9363,6 +9363,9 @@
         }
     },
     "et": {
+        "https://idp.aku.edu.et/simplesaml/saml2/idp/metadata.php": {
+            "en": "Aksum University"
+        },
         "https://idp.bdu.edu.et/simplesaml/module.php/saml/idp/metadata": {
             "en": "Bahir Dar University"
         },
@@ -9377,6 +9380,12 @@
         },
         "https://idp.hu.edu.et/simplesaml/module.php/saml/idp/metadata": {
             "en": "Hawassa University"
+        },
+        "https://idp.uog.edu.et/simplesaml/module.php/saml/idp/metadata": {
+            "en": "University of Gondar"
+        },
+        "https://idp.uok.edu.et/simplesaml/saml2/idp/metadata.php": {
+            "en": "University of Kabridahar"
         }
     },
     "fi": {
@@ -14401,6 +14410,9 @@
         "https://ids.gist.ac.kr/idp/simplesamlphp": {
             "en": "Gwangju Institute of Science and Technology"
         },
+        "https://ids.ust.ac.kr/idp/simplesamlphp": {
+            "en": "University of Science and Technology"
+        },
         "https://kafe.inha.ac.kr/idp/simplesamlphp": {
             "en": "Inha University"
         },
@@ -16407,6 +16419,9 @@
         }
     },
     "org": {
+        "https://idp.just.edu.so/idp": {
+            "en": "Jamhuriya University of Science and Technology (JUST)"
+        },
         "https://idp.somaliren.org.so/idp/shibboleth": {
             "en": "Somali Research and Education Network"
         }

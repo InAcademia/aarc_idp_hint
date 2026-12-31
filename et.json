@@ -1,4 +1,7 @@
 {
+    "https://idp.aku.edu.et/simplesaml/saml2/idp/metadata.php": {
+        "en": "Aksum University"
+    },
     "https://idp.bdu.edu.et/simplesaml/module.php/saml/idp/metadata": {
         "en": "Bahir Dar University"
     },
@@ -13,5 +16,11 @@
     },
     "https://idp.hu.edu.et/simplesaml/module.php/saml/idp/metadata": {
         "en": "Hawassa University"
+    },
+    "https://idp.uog.edu.et/simplesaml/module.php/saml/idp/metadata": {
+        "en": "University of Gondar"
+    },
+    "https://idp.uok.edu.et/simplesaml/saml2/idp/metadata.php": {
+        "en": "University of Kabridahar"
     }
 }

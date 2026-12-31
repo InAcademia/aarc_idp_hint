@@ -38,6 +38,9 @@
     "https://ids.gist.ac.kr/idp/simplesamlphp": {
         "en": "Gwangju Institute of Science and Technology"
     },
+    "https://ids.ust.ac.kr/idp/simplesamlphp": {
+        "en": "University of Science and Technology"
+    },
     "https://kafe.inha.ac.kr/idp/simplesamlphp": {
         "en": "Inha University"
     },

@@ -1,4 +1,7 @@
 {
+    "https://idp.just.edu.so/idp": {
+        "en": "Jamhuriya University of Science and Technology (JUST)"
+    },
     "https://idp.somaliren.org.so/idp/shibboleth": {
         "en": "Somali Research and Education Network"
     }
