@@ -16445,6 +16445,9 @@
         "https://idp.iba-suk.edu.pk/idp/shibboleth": {
             "en": "Sukkur IBA University, Pakistan"
         },
+        "https://idp.iiu.edu.pk/idp/shibboleth": {
+            "en": "International Islamic University Islamabad (IIUI), Pakistan"
+        },
         "https://idp.neduet.edu.pk/idp/shibboleth": {
             "en": "NED University of Engineering and Technology, Pakistan"
         },
